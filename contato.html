@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quartzo Portfólio">
+    <meta name="author" content="Sthefany Oliveira">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <link rel="icon" type="image/svg" href="./assets/img/faviconsf.jpg" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>MANGAS PORTFÓLIO</title>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>PORTFÓLIO MANGAS</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="contato.html" class="active">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Principal -->
+    <main class="main_contato">
+        <!-- Seção do Formulário -->
+        <form action="#" method="submit" id="formulario">
+            <h2>Entre em Contato</h2>
+
+            <label for="name">Nome:</label>
+            <input id="name" type="text" name="name" placeholder="Digite seu nome" />
+            <span id="errNome"></span>
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" name="email" placeholder="Digite seu email" />
+            <span id="errEmail"></span>
+
+            <label for="subject">Assunto:</label>
+            <input id="subject" type="text" name="subject" placeholder="Digite o assunto" />
+            <span id="errSubject"></span>
+
+            <label for="message">Mensagem:</label>
+            <textarea id="message" name="message" placeholder="Digite sua mensagem"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <!-- Seção do Maps -->
+        <article class="article_mapa">
+            <h2>Onde Estamos</h2>
+            <address>
+                <p>R. Henrique Oliveira Santos, 88</p>
+                <p>São Vicente, Cariacica - ES</p>
+            </address>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3740.7725710424716!2d-40.39820992493812!3d-20.351011981134082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xb8394a29e03ff7%3A0x1071bf3516020c4a!2sR.%20Henrique%20Oliveira%20Santos%2C%2088%20-%20S%C3%A3o%20Vicente%2C%20Cariacica%20-%20ES%2C%2029144-352!5e0!3m2!1spt-BR!2sbr!4v1762984495893!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            
+           </main>
+        </main>
+        <!-- Rodapé -->
+        <footer>
+            <!-- Seção de Contatos -->
+             <section>
+                <a href="https://www.instagram.com/emily_mangas/" target="_blank" rel="noopener noreferrer">
+                    <img src="./assets/img/instagramicon.png" alt=" Link para o Instagram">
+                </a>
+                <a href="https://www.linkedin.com/in/emily-mangas/" target="_blank" rel="noopener noreferrer">
+                    <img src="./assets/img/linkedinicon.png" alt=" Link para o Linkedin">
+                </a>
+                <a href="https://github.com/Emy2mangas" target="_blank" rel="noopener noreferrer">
+                    <img src="./assets/img/giticon.png" alt=" Link para o GitHub">
+                </a>
+             </section>
+                <h3> &copy; 2024 Emily Mangas. Todos os direitos reservados.</h3>
+        </footer>
+        <!-- Script JavaScript-->
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
